@@ -28,3 +28,9 @@ fi
 if command -v bat >/dev/null 2>&1; then
   alias cat='bat'
 fi
+
+# An SSH shell has no WAYLAND_DISPLAY, so fall back to the Plasma session's socket.
+if command -v kscreen-doctor >/dev/null 2>&1; then
+  alias screenoff='WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-1}" QT_QPA_PLATFORM=wayland kscreen-doctor --dpms off'
+  alias screenon='WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-1}" QT_QPA_PLATFORM=wayland kscreen-doctor --dpms on'
+fi
