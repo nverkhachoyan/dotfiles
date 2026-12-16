@@ -40,6 +40,20 @@ shellcheck -x "$repo_root"/scripts/*.sh "$repo_root"/scripts/lib/*.sh \
   "$repo_root"/config/shell/bashrc "$repo_root"/config/shell/profile \
   "$repo_root"/config/shell/*.sh "$repo_root"/config/shell/env.d/*.sh
 
+printf '%s\n' 'Checking env.sh builds the same PATH in sh, bash and zsh...'
+env_path() {
+  env -i HOME="$check_home" XDG_CONFIG_HOME="$repo_root/config" PATH=/usr/bin:/bin \
+    "$@" ". '$repo_root/config/shell/env.sh' && printf '%s' \"\$PATH\""
+}
+# -f keeps zsh from running /etc/zshenv, which can set its own PATH.
+sh_path="$(env_path "$(command -v sh)" -fc)"
+for shell in bash zsh; do
+  if [ "$(env_path "$(command -v "$shell")" -fc)" != "$sh_path" ]; then
+    printf 'env.sh builds a different PATH in %s than in sh.\n' "$shell" >&2
+    exit 1
+  fi
+done
+
 printf '%s\n' 'Checking secrets stay ignored...'
 if ! git -C "$repo_root" check-ignore -q config/gh/hosts.yml; then
   printf '%s\n' 'config/gh/hosts.yml must be gitignored (it can hold OAuth tokens).' >&2

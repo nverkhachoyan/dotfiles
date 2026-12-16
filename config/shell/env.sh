@@ -55,15 +55,16 @@ fi
 path_prepend "/usr/local/sbin"
 path_prepend "/usr/local/bin"
 
-if [ -n "${DOTFILES_PLATFORM_PATHS:-}" ]; then
-  old_ifs="$IFS"
-  IFS=:
-  for platform_path in $DOTFILES_PLATFORM_PATHS; do
-    path_prepend "$platform_path"
-  done
-  IFS="$old_ifs"
-  unset old_ifs platform_path
-fi
+# Split by hand: zsh doesn't split an unquoted $DOTFILES_PLATFORM_PATHS on IFS.
+platform_paths="${DOTFILES_PLATFORM_PATHS:-}"
+while [ -n "$platform_paths" ]; do
+  path_prepend "${platform_paths%%:*}"
+  case "$platform_paths" in
+    *:*) platform_paths="${platform_paths#*:}" ;;
+    *) platform_paths="" ;;
+  esac
+done
+unset platform_paths
 
 path_prepend "$HOME/.config/emacs/bin"
 path_prepend "$HOME/.lmstudio/bin"
