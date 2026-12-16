@@ -18,14 +18,15 @@ alias mkdir='mkdir -p'
 alias reload='exec "$SHELL" -l'
 alias t='tmux'
 
-if command -v eza >/dev/null 2>&1; then
+# Terminals only: agents and scripts that load this file need the real ls and cat.
+if [ -t 1 ] && command -v eza >/dev/null 2>&1; then
   alias ls='eza --sort=type --icons --hyperlink --time-style relative --no-user --no-permissions'
   alias ll='eza -lah --sort=type --icons --hyperlink --time-style relative'
   alias la='ls -A'
   alias l='ls'
 fi
 
-if command -v bat >/dev/null 2>&1; then
+if [ -t 1 ] && command -v bat >/dev/null 2>&1; then
   alias cat='bat'
 fi
 
