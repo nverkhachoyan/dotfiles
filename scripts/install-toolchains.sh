@@ -18,6 +18,11 @@ export RUSTUP_HOME="${RUSTUP_HOME:-$XDG_DATA_HOME/rustup}"
 export GOPATH="${GOPATH:-$HOME/Dev/go}"
 export PATH="$HOME/.local/bin:$XDG_DATA_HOME/mise/shims:$CARGO_HOME/bin:$PATH"
 
+# mise needs a plain `python` for pipx tools, and Homebrew only links python3.
+if [ "$(detect_os)" = darwin ]; then
+  PATH="$(brew --prefix)/opt/python3/libexec/bin:$PATH"
+fi
+
 # A VM only gets the tools in profiles/vm/tools.txt. The rest of config.toml
 # stays listed but uninstalled, which mise ignores.
 tools=()
