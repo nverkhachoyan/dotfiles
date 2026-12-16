@@ -68,13 +68,15 @@ fi
 path_prepend "$HOME/.config/emacs/bin"
 path_prepend "$HOME/.lmstudio/bin"
 path_prepend "$HOME/.opencode/bin"
+path_prepend "$HOME/.photon/bin"
 path_prepend "$BUN_INSTALL/bin"
 path_prepend "$GOPATH/bin"
-path_prepend "${PNPM_HOME:-}"
+path_prepend "${PNPM_HOME:+$PNPM_HOME/bin}"
 path_prepend "$CARGO_HOME/bin"
-path_prepend "$XDG_DATA_HOME/mise/shims"
 path_prepend "$HOME/bin"
 path_prepend "$HOME/.local/bin"
+# Last, because installers drop their own node and uv into ~/.local/bin.
+path_prepend "$XDG_DATA_HOME/mise/shims"
 
 export PATH
 unset -f path_prepend
