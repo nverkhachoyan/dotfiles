@@ -22,6 +22,12 @@ lua-language-server = "latest"
 neovim = "latest"
 "npm:@agentclientprotocol/codex-acp" = "latest"
 "npm:@biomejs/biome" = "latest"
+"npm:@google/gemini-cli" = { version = "latest", os = ["macos"] }
+"npm:@kilocode/cli" = { version = "latest", os = ["macos"] }
+"npm:@publishkit/cli" = { version = "latest", os = ["macos"] }
+"npm:agent-device" = { version = "latest", os = ["macos"] }
+"npm:clerk" = { version = "latest", os = ["macos"] }
+"npm:eas-cli" = { version = "latest", os = ["macos"] }
 "npm:prettier" = "latest"
 "npm:typescript" = "latest"
 "npm:typescript-language-server" = "latest"

@@ -258,6 +258,54 @@ specifiers = ["latest"]
 [tools."npm:@biomejs/biome".provenance]
 repository = "github.com/biomejs/biome"
 
+[[tools."npm:@google/gemini-cli"]]
+version = "0.73.0"
+aube = { path = "locks/npm-google-gemini-cli/0.73.0", digest = "sha256:339dc17d2ea5343ec977771db49b2f38d3c94919fa6f7401b5bd87adb0535962" }
+backend = "npm:@google/gemini-cli"
+specifiers = ["latest"]
+
+[[tools."npm:@kilocode/cli"]]
+version = "7.9.0"
+aube = { path = "locks/npm-kilocode-cli/7.9.0", digest = "sha256:eaa4862097086287139e7262dafeb8b476a16f359cbe1a1acee39615a2cd1786" }
+backend = "npm:@kilocode/cli"
+specifiers = ["latest"]
+
+[tools."npm:@kilocode/cli".provenance]
+repository = "github.com/Kilo-Org/kilocode"
+
+[[tools."npm:@publishkit/cli"]]
+version = "0.10.1"
+aube = { path = "locks/npm-publishkit-cli/0.10.1", digest = "sha256:e3046f9de0ec7a92f55f3a7b8881129f1bcdde6436c87a3712ac92fae07405c7" }
+backend = "npm:@publishkit/cli"
+specifiers = ["latest"]
+
+[[tools."npm:agent-device"]]
+version = "0.22.4"
+aube = { path = "locks/npm-agent-device/0.22.4", digest = "sha256:18c6144ee37692bcca03f9e821cef91f41a6acd95b4fedb0f20238a711ffd74f" }
+backend = "npm:agent-device"
+specifiers = ["latest"]
+
+[tools."npm:agent-device".provenance]
+repository = "github.com/callstack/agent-device"
+
+[[tools."npm:clerk"]]
+version = "4.7.1"
+aube = { path = "locks/npm-clerk/4.7.1", digest = "sha256:baa17ae1324f4fb5d4501795160677db3f6b31ee1a78c604fa0bd6a87adfd029" }
+backend = "npm:clerk"
+specifiers = ["latest"]
+
+[tools."npm:clerk".provenance]
+repository = "github.com/clerk/cli"
+
+[[tools."npm:eas-cli"]]
+version = "28.4.1"
+aube = { path = "locks/npm-eas-cli/28.4.1", digest = "sha256:89af76533a4a243f0f5abe6365eff47780d9a9e497d28b6ad9cf3f4d9bd57739" }
+backend = "npm:eas-cli"
+specifiers = ["latest"]
+
+[tools."npm:eas-cli".provenance]
+repository = "github.com/expo/eas-cli"
+
 [[tools."npm:prettier"]]
 version = "3.10.2"
 aube = { path = "locks/npm-prettier/3.10.2", digest = "sha256:209c0e8400414cc9892572f8300eacebc8f0fb37c406e8e664dc523dc6c240b4" }

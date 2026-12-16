@@ -1,0 +1,137 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@kilocode/cli':
+        specifier: 7.9.0
+        version: 7.9.0
+
+packages:
+
+  '@kilocode/cli-darwin-arm64@7.9.0':
+    resolution: {integrity: sha512-UVOtZP9hJwUJ60XR0eB45XOaMTNKaANZWvxOXIfODwue7KoRv/rDUWqKrgDeYa07/RG48wwQn+mEBLqqdJ2bNw==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@kilocode/cli-darwin-x64-baseline@7.9.0':
+    resolution: {integrity: sha512-jdcZ7hVsaU6/k+oDOBd46f620ToiUE0FaYMkkt8Q5FqJLdcr5yV5Mv0sLKJjC8SvSShm9cjcYiWgHoO3Lp7+YQ==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@kilocode/cli-darwin-x64@7.9.0':
+    resolution: {integrity: sha512-yuIyeIqoa7FtiHBAM6pc+E96qEk8k+I8DkjvRckowgZjrUj7+2cuagSYh0WWGjlqJpiiA8haxwzrCit8WZI+Sg==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@kilocode/cli-linux-arm64-musl@7.9.0':
+    resolution: {integrity: sha512-trzuLaG9QTY0BI7/tmu+VTsjufs592eemps/CqTl85h2gBx+6tgkJRUZFopwhFMzWd7Q2KYWSD+mqPYFc5qOAQ==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@kilocode/cli-linux-arm64@7.9.0':
+    resolution: {integrity: sha512-FgXOgrbIZn6UxXkdZWh218vZsJEkPOZGqGIOBWZ+GBhoBzHqPQ+3Cp65q0YV7sQuy56h3B/DRxTkH+MGdqnvNA==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@kilocode/cli-linux-x64-baseline-musl@7.9.0':
+    resolution: {integrity: sha512-Dn7XXtTmy8xQkuZnUTWOIPp6olWZEdbTCJOK1IdDbTXRhlxZIghx5NAbUSSeywyOJRWrLGrzdljnNAM/p8+2uw==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@kilocode/cli-linux-x64-baseline@7.9.0':
+    resolution: {integrity: sha512-mzxUY7TClDpA0PWYGwONMT9H1x18x1WSATeLZ+p07BTZVLDRw24mrGAOfsDw6fTROtwLBnmCyYb4stEzKTr2qQ==}
+    cpu: [x64]
+    os: [linux]
+
+  '@kilocode/cli-linux-x64-musl@7.9.0':
+    resolution: {integrity: sha512-7u0B1f7lNfs52BVHzjZoz7Uq6FYEJOKjMZOpvMi4zGA4si1uMQEWSq187WggovZXPdqpfwoKY1hXMmFtQa3hcw==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@kilocode/cli-linux-x64@7.9.0':
+    resolution: {integrity: sha512-scbVauQ/MTY2XnDb1RkrDvQZsiAtgU3o+WSt6lXzzfxIHFUWnuGwmV2zTbpAuT3E3X90Nc/TZncZPPYirHt96Q==}
+    cpu: [x64]
+    os: [linux]
+
+  '@kilocode/cli-windows-arm64@7.9.0':
+    resolution: {integrity: sha512-F3RmJBZPj8nhCjRPpD4vbStmWtQ30IR1Dm9J584whf2fFahfEvtqvgYOxMujgMpPiLOYD78rDfEfiaqOUvNV9w==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@kilocode/cli-windows-x64-baseline@7.9.0':
+    resolution: {integrity: sha512-dxbRxB9ur6C7GAu2PKJecc9PUAFrq+yGsuk8QRZGiT323KHDNqTOX4KAjT5eDTIdWzft8AmWKFHH5nwCfQFaFQ==}
+    cpu: [x64]
+    os: [win32]
+
+  '@kilocode/cli-windows-x64@7.9.0':
+    resolution: {integrity: sha512-p4qY73rtNEwvb6hhZ6bXKzZiWl0QJ+Tc5eddLBYAOonZ1nIU2OoYEnPMTMMiiFwN6Mru6puzkS5s1apKYDfZcQ==}
+    cpu: [x64]
+    os: [win32]
+
+  '@kilocode/cli@7.9.0':
+    resolution: {integrity: sha512-aQSAamXGb3tInRlZ89N9kJ4F3j2C+BsNCnMBolIKeJiKN2+0hPSJYuZv0u93trz+4UFDGd4XPs5rSuRZLZ5ssA==}
+    cpu: [arm64, x64]
+    os: [darwin, linux, win32]
+    hasBin: true
+
+snapshots:
+
+  '@kilocode/cli-darwin-arm64@7.9.0':
+    optional: true
+
+  '@kilocode/cli-darwin-x64-baseline@7.9.0':
+    optional: true
+
+  '@kilocode/cli-darwin-x64@7.9.0':
+    optional: true
+
+  '@kilocode/cli-linux-arm64-musl@7.9.0':
+    optional: true
+
+  '@kilocode/cli-linux-arm64@7.9.0':
+    optional: true
+
+  '@kilocode/cli-linux-x64-baseline-musl@7.9.0':
+    optional: true
+
+  '@kilocode/cli-linux-x64-baseline@7.9.0':
+    optional: true
+
+  '@kilocode/cli-linux-x64-musl@7.9.0':
+    optional: true
+
+  '@kilocode/cli-linux-x64@7.9.0':
+    optional: true
+
+  '@kilocode/cli-windows-arm64@7.9.0':
+    optional: true
+
+  '@kilocode/cli-windows-x64-baseline@7.9.0':
+    optional: true
+
+  '@kilocode/cli-windows-x64@7.9.0':
+    optional: true
+
+  '@kilocode/cli@7.9.0':
+    optionalDependencies:
+      '@kilocode/cli-darwin-arm64': 7.9.0
+      '@kilocode/cli-darwin-x64': 7.9.0
+      '@kilocode/cli-darwin-x64-baseline': 7.9.0
+      '@kilocode/cli-linux-arm64': 7.9.0
+      '@kilocode/cli-linux-arm64-musl': 7.9.0
+      '@kilocode/cli-linux-x64': 7.9.0
+      '@kilocode/cli-linux-x64-baseline': 7.9.0
+      '@kilocode/cli-linux-x64-baseline-musl': 7.9.0
+      '@kilocode/cli-linux-x64-musl': 7.9.0
+      '@kilocode/cli-windows-arm64': 7.9.0
+      '@kilocode/cli-windows-x64': 7.9.0
+      '@kilocode/cli-windows-x64-baseline': 7.9.0

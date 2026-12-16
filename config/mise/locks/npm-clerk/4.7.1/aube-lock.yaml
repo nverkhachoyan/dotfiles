@@ -1,0 +1,101 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      clerk:
+        specifier: 4.7.1
+        version: 4.7.1
+
+packages:
+
+  '@clerk/cli-darwin-arm64@4.7.1':
+    resolution: {integrity: sha512-+d6GZgnqPaM0CAwKMFBYU2LMOB3bmlLNo0Ty+pZ9jqKuXmYua95eSEnNbMG2aqXU/N62k8BhFGqS6kQsy7zHpQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@clerk/cli-darwin-x64@4.7.1':
+    resolution: {integrity: sha512-CJPgnmyoMrORudrOnovlyL33WlgYa1+EsT8blxX8SaF411Ri5PU+o5Szt1cXA2DDZMO6Fpd8qhyLxDWNl+ddZA==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@clerk/cli-linux-arm64-musl@4.7.1':
+    resolution: {integrity: sha512-jh+OIneoMhX67lLXs+Jc2xn4IqpMU8cV+yiteTfq3/hZUucjedABZmp2p7ha6bo9LL6DVLyDPKMihDdq9B4Lsg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@clerk/cli-linux-arm64@4.7.1':
+    resolution: {integrity: sha512-Oo3+uvm6JxFwU5VmkXm2w8eW0R0AiNzBjno781C7dCryLCVUG1K7Mw0HKgjMOVuqDXXj3NGtfW/mNdbG32lqwg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@clerk/cli-linux-x64-musl@4.7.1':
+    resolution: {integrity: sha512-8dgLFhiqJFhAT4FpZw1NF8gC+WO200MJLKxCkAf90eWQDTWvFbXdcSoLOdXA7pcSNEL5G1MCtdAfY2rjs/iESw==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@clerk/cli-linux-x64@4.7.1':
+    resolution: {integrity: sha512-IRWw8H15cMwK2xHQJyUVmxHdP71KKlnfVHF+4hCubawV+FVcmWgDtl1kKlXFcvASpZdHqlf1NB68cNCaCLMHSA==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@clerk/cli-win32-arm64@4.7.1':
+    resolution: {integrity: sha512-Ll44LnR7AA0k3kQaojG+fo01NYmMDfnaoeGGjapFPyj5x2UPXiYTxr0iJgXC159kkJkxtImH3tOhzagkHPf8LQ==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@clerk/cli-win32-x64@4.7.1':
+    resolution: {integrity: sha512-6SO/KD5CRT+OhPZeg+ZOf+wwo4C7204rTsi1Rydn2u7lMooXoODECf63oGm4nAzifwTsLo99BWptVvtcNUZxBw==}
+    cpu: [x64]
+    os: [win32]
+
+  clerk@4.7.1:
+    resolution: {integrity: sha512-6HnguKbfBLay0QikZZJRJh1VXKlIlTR/9e8UV+MslUJtJZY4r8K+qaeTyRPK0WRgtQpCpqldhqb9xiZE++reZQ==}
+    engines: {node: '>=20.0.0'}
+    hasBin: true
+
+snapshots:
+
+  '@clerk/cli-darwin-arm64@4.7.1':
+    optional: true
+
+  '@clerk/cli-darwin-x64@4.7.1':
+    optional: true
+
+  '@clerk/cli-linux-arm64-musl@4.7.1':
+    optional: true
+
+  '@clerk/cli-linux-arm64@4.7.1':
+    optional: true
+
+  '@clerk/cli-linux-x64-musl@4.7.1':
+    optional: true
+
+  '@clerk/cli-linux-x64@4.7.1':
+    optional: true
+
+  '@clerk/cli-win32-arm64@4.7.1':
+    optional: true
+
+  '@clerk/cli-win32-x64@4.7.1':
+    optional: true
+
+  clerk@4.7.1:
+    optionalDependencies:
+      '@clerk/cli-darwin-arm64': 4.7.1
+      '@clerk/cli-darwin-x64': 4.7.1
+      '@clerk/cli-linux-arm64': 4.7.1
+      '@clerk/cli-linux-arm64-musl': 4.7.1
+      '@clerk/cli-linux-x64': 4.7.1
+      '@clerk/cli-linux-x64-musl': 4.7.1
+      '@clerk/cli-win32-arm64': 4.7.1
+      '@clerk/cli-win32-x64': 4.7.1
