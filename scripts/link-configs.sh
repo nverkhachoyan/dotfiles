@@ -25,10 +25,18 @@ if [ "$(detect_profile)" = vm ]; then
   skip_configs=(alacritty ghostty zed)
 fi
 
+# Zed saves this machine's SSH connections in its settings, and the repo is
+# public. On a Mac the file starts as a copy of the shared one and stays local.
+if [ "$(detect_os)" = darwin ]; then
+  skip_configs+=(zed/settings.json)
+fi
+
 is_skipped() {
   local name
   for name in ${skip_configs[@]+"${skip_configs[@]}"}; do
-    [ "$1" = "$name" ] && return 0
+    case "$1" in
+      "$name" | "$name"/*) return 0 ;;
+    esac
   done
   return 1
 }
@@ -41,16 +49,12 @@ backup_file() {
   printf 'Backed up %s -> %s\n' "$target" "$backup"
 }
 
-top_dir() {
-  printf '%s\n' "${1%%/*}"
-}
-
 # Move real files out of the way so stow can link over them.
 backup_conflicts() {
   local package_dir="$1" target_dir="$2" source target parent
 
   while IFS= read -r -d '' source; do
-    is_skipped "$(top_dir "${source#"$package_dir"/}")" && continue
+    is_skipped "${source#"$package_dir"/}" && continue
     target="$target_dir/${source#"$package_dir"/}"
     parent="$(dirname "$target")"
 
@@ -77,8 +81,15 @@ backup_conflicts "$repo_root/home" "$HOME"
 
 config_ignores=()
 if [ "${#skip_configs[@]}" -gt 0 ]; then
-  # Stow matches an anchored pattern against each file's name.
+  # Stow matches an anchored pattern against the path inside the package.
   config_ignores=("--ignore=^($(IFS='|' && printf '%s' "${skip_configs[*]}"))\$")
+fi
+
+if [ "$(detect_os)" = darwin ]; then
+  # A real folder, or stow would link all of it, settings included.
+  mkdir -p "$HOME/.config/zed"
+  [ -e "$HOME/.config/zed/settings.json" ] ||
+    cp "$repo_root/config/zed/settings.json" "$HOME/.config/zed/settings.json"
 fi
 
 "$stow_bin" --dir="$repo_root" --target="$HOME/.config" \

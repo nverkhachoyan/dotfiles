@@ -47,6 +47,10 @@ The Nerd Fonts the terminal configs use come from
 
 Files that would block a link are renamed to `<name>.bak`.
 
+On macOS, `~/.config/zed/settings.json` is a local copy instead of a link,
+because Zed saves SSH connections in it. Copy settings worth sharing into
+`config/zed/settings.json` by hand.
+
 Shell startup files (`~/.profile`, `~/.bashrc`, `~/.zprofile`, `~/.zshrc`) are
 not links. They are small local files that load the shared versions in
 `config/shell/`, so installers that append to them don't change the repo.

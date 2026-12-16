@@ -90,6 +90,18 @@ test -f "$check_home/.config/alacritty/themes/codex-noir.toml"
 test ! -e "$check_home/.config/alacritty/color.toml"
 test -f "$check_home/.config/mise/config.toml"
 
+# On macOS the Zed settings start as a copy and stay local.
+if [ "$(uname -s)" = Darwin ]; then
+  zed_settings="$check_home/.config/zed/settings.json"
+  test -L "$check_home/.config/zed/keymap.json"
+  test ! -L "$zed_settings"
+  cmp -s "$repo_root/config/zed/settings.json" "$zed_settings"
+  printf '%s\n' '{}' >"$zed_settings"
+  link_configs
+  grep -qxF '{}' "$zed_settings"
+  test ! -e "$zed_settings.bak"
+fi
+
 printf '%s\n' 'Checking vm profile linking...'
 vm_home="$check_home/vm"
 mkdir -p "$vm_home/.config/zed"
