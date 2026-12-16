@@ -39,6 +39,9 @@ lists only hold system pieces: compilers and debuggers, zsh plugins, GUI apps,
 and the few tools the shell needs before mise is set up (starship, direnv,
 zoxide). eza and btop stay there too because they don't ship macOS binaries.
 
+On macOS, bootstrap also makes Caps Lock act as Control, through a launch agent
+in `profiles/darwin/launch-agents/`.
+
 macOS packages come from `profiles/darwin/Brewfile`. On Linux they come from
 `profiles/linux/<distro>/packages.txt`, after running that profile's `setup.sh`
 if it has one. Distros without a profile only get configs linked.

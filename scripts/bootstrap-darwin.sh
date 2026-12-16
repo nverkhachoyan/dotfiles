@@ -60,6 +60,8 @@ screenshots_dir="$HOME/Documents/Media/Screenshots"
 mkdir -p "$screenshots_dir"
 defaults write com.apple.screencapture location -string "$screenshots_dir"
 
+"$repo_root/scripts/install-caps-lock-darwin.sh"
+
 # Stow and mise are installed by the Brewfile above.
 "$repo_root/scripts/link-configs.sh"
 "$repo_root/scripts/relocate-home-configs.sh"
