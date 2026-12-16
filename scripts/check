@@ -108,7 +108,7 @@ printf '%s\n' 'Checking vm profile tool list...'
 config_tools="$(sed -n '/^\[tools\]/,$ s/^"\{0,1\}\([^" =]*\)"\{0,1\} *=.*/\1/p' \
   "$repo_root/config/mise/config.toml")"
 while IFS= read -r tool; do
-  if ! printf '%s\n' "$config_tools" | grep -qxF "$tool"; then
+  if ! grep -qxF "$tool" <<<"$config_tools"; then
     printf 'profiles/vm/tools.txt lists %s, which config/mise/config.toml does not.\n' "$tool" >&2
     exit 1
   fi

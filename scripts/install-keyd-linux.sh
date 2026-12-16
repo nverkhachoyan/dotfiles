@@ -33,7 +33,7 @@ esac
 version="v2.6.0"
 
 if ! command -v keyd >/dev/null 2>&1 ||
-  ! keyd --version 2>/dev/null | grep -qF "keyd $version"; then
+  ! grep -qF "keyd $version" <<<"$(keyd --version 2>/dev/null)"; then
   build_dir="$(mktemp -d)"
   trap 'rm -rf "$build_dir"' EXIT
 
